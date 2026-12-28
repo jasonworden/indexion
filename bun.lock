@@ -7,7 +7,7 @@
       "devDependencies": {
         "@eslint-community/eslint-plugin-eslint-comments": "^4.7.1",
         "@eslint/js": "^10.0.1",
-        "@mermaid-lint/cli": "^0.86.2",
+        "@mermaid-lint/cli": "^0.86.3",
         "eslint": "^10.0.3",
         "eslint-config-prettier": "^10.1.8",
         "eslint-plugin-import": "^2.32.0",
@@ -465,9 +465,9 @@
 
     "@mermaid-js/shared": ["@mermaid-js/shared@13.0.0", "", { "peerDependencies": { "@mermaid-js/core": "13.0.0" } }, "sha512-6joIC1KFJ4v2GaAFG72ypXk5Ja5oH/HwN51gY7H28+gCb7ZRg91Z7cPDrW0e8QTSsOjXIEMkzDw4vtg1mNm8CQ=="],
 
-    "@mermaid-lint/cli": ["@mermaid-lint/cli@0.86.2", "", { "dependencies": { "@mermaid-lint/core": "0.86.2", "chalk": "^5.4.1", "fast-glob": "^3.3.3" }, "bin": { "mermaid-lint": "dist/cli.js" } }, "sha512-idjFChmU6as6a+jz+huKHnjnxpufhmvwc+SZ75e9eBcg6HN/ZCwR6wmcv89MnCkimtri4yy7H5RAq5Njum3n4g=="],
+    "@mermaid-lint/cli": ["@mermaid-lint/cli@0.86.3", "", { "dependencies": { "@mermaid-lint/core": "0.86.3", "chalk": "^5.4.1", "fast-glob": "^3.3.3" }, "bin": { "mermaid-lint": "dist/cli.js" } }, "sha512-KmdsmThj4kozBHVgI7ARrhp1gtl9oL09Ol8riofuBlaWqFB66U3aujEY0O52V/dppBdAFi4zNvYKTHZtgHBc7w=="],
 
-    "@mermaid-lint/core": ["@mermaid-lint/core@0.86.2", "", { "dependencies": { "lilconfig": "^3.0.0", "mermaid": "13.0.0", "micromatch": "^4.0.0" } }, "sha512-E6IBEHyEOASIEZwevGzjOS3I3afJdy9kC8Q/pYE3lTJRkePADwtSv0cXRcEndYGYd8im1vXYX7D2QwIAtXMk3w=="],
+    "@mermaid-lint/core": ["@mermaid-lint/core@0.86.3", "", { "dependencies": { "lilconfig": "^3.0.0", "mermaid": "13.0.0", "micromatch": "^4.0.0" } }, "sha512-9xxyMMHstLzgjnuCP0UNECzyp6+gKj+dg4cZL+zK7HubRiCoF0zPZ/kFckh85rCBYH1LK76c1iGHs/DUMJHGXA=="],
 
     "@microsoft/api-extractor": ["@microsoft/api-extractor@7.57.7", "", { "dependencies": { "@microsoft/api-extractor-model": "7.33.4", "@microsoft/tsdoc": "~0.16.0", "@microsoft/tsdoc-config": "~0.18.1", "@rushstack/node-core-library": "5.20.3", "@rushstack/rig-package": "0.7.2", "@rushstack/terminal": "0.22.3", "@rushstack/ts-command-line": "5.3.3", "diff": "~8.0.2", "lodash": "~4.17.23", "minimatch": "10.2.3", "resolve": "~1.22.1", "semver": "~7.5.4", "source-map": "~0.6.1", "typescript": "5.8.2" }, "bin": { "api-extractor": "bin/api-extractor" } }, "sha512-kmnmVs32MFWbV5X6BInC1/TfCs7y1ugwxv1xHsAIj/DyUfoe7vtO0alRUgbQa57+yRGHBBjlNcEk33SCAt5/dA=="],
 
